@@ -32,7 +32,6 @@ in {
 
   # https://github.com/nix-community/impermanence?tab=readme-ov-file#btrfs-subvolumes
   boot.initrd.systemd = {
-    enable = true; # Default in 26.05
     services.wipe-file-systems = {
       # Specify dependencies explicitly
       unitConfig.DefaultDependencies = false;
@@ -158,8 +157,8 @@ in {
 
   hardware.fw-fanctrl = {
     enable = true;
-    config = {
-      defaultStrategy = "deaf";
+    settings = {
+      defaultStrategy = "agile";
     };
   };
 
@@ -171,7 +170,6 @@ in {
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
 
     # use the example session manager (no others are packaged yet so
     # this is enabled by default, no need to redefine it in your config
@@ -309,7 +307,7 @@ in {
   programs.nix-ld.libraries = with pkgs; [
     jemalloc
     gcc
-    libz
+    zlib
     stdenv.cc.cc.lib
   ];
 

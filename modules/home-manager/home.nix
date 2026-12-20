@@ -118,6 +118,8 @@
     viAlias = true;
     vimAlias = true;
     vimdiffAlias = true;
+    withRuby = false;
+    withPython3 = false;
   };
 
   home.sessionVariables = {
@@ -190,7 +192,7 @@
     shellAliases = {
       k = "kubectl";
     };
-    dotDir = ".config/zsh";
+    dotDir = "${vars.home}/${vars.username}/.config/zsh";
   };
 
   programs.fzf = {
@@ -224,7 +226,7 @@
     enable = true;
     shell = "${pkgs.fish}/bin/fish";
     terminal =
-      if pkgs.stdenv.isDarwin
+      if pkgs.stdenv.hostPlatform.isDarwin
       then "xterm-ghostty"
       else "tmux-256color";
     escapeTime = 0;
