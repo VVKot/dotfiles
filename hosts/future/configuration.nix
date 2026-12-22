@@ -324,6 +324,11 @@ in {
 
   services.languagetool.enable = true;
 
+  services.usbmuxd = {
+    enable = true;
+    package = pkgs.usbmuxd2;
+  };
+
   systemd.user.services = {
     set-brightness = {
       description = "Set default screen brightness";

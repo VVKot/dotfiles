@@ -7,10 +7,11 @@ args @ {pkgs, ...}: {
     ../../modules/nixos/comms.nix
     ../../modules/nixos/gnome.nix
     ../../modules/nixos/gtk.nix
+    ../../modules/nixos/ios-connection.nix
     ../../modules/nixos/keepass.nix
     ../../modules/nixos/librewolf.nix
-    ../../modules/nixos/rust-rover.nix
     ../../modules/nixos/media.nix
+    ../../modules/nixos/rust-rover.nix
     ../../modules/nixos/zathura.nix
   ];
 
