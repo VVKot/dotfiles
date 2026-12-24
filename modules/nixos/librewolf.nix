@@ -26,17 +26,34 @@ args @ {pkgs, ...}: {
           default = "google";
 
           order = [
+            "google"
             "ddg"
             "youtube"
             "NixOS Options"
             "Nix Packages"
             "Sourcegraph"
-            "google"
           ];
 
           engines = {
             "bing".metaData.hidden = true;
             "amazondotcom-us".metaData.hidden = true;
+
+            "google" = {
+              icon = "https://google.com/favicon.ico";
+              updateInterval = 24 * 60 * 60 * 1000;
+              definedAliases = ["@g"];
+              urls = [
+                {
+                  template = "https://google.com/search";
+                  params = [
+                    {
+                      name = "q";
+                      value = "{searchTerms}";
+                    }
+                  ];
+                }
+              ];
+            };
 
             "youtube" = {
               icon = "https://youtube.com/favicon.ico";
