@@ -282,11 +282,12 @@ in {
   # List packages installed in system profile. To search, run: $ nix
   # search wget
   environment.systemPackages = with pkgs; [
-    ungoogled-chromium
-    ghostty
-    wl-clipboard
-    fw-fanctrl
     brightnessctl
+    fw-fanctrl
+    ghostty
+    keepassxc
+    ungoogled-chromium
+    wl-clipboard
 
     kdePackages.okular
     krita

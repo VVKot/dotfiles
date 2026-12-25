@@ -2,6 +2,8 @@ args @ {pkgs, ...}: {
   programs.librewolf = {
     enable = true;
 
+    nativeMessagingHosts = [pkgs.keepassxc];
+
     profiles = {
       default = {
         id = 0;
