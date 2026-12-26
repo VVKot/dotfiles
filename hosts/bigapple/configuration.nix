@@ -122,6 +122,7 @@ in {
       "macs-fan-control"
       "microsoft-auto-update"
       "microsoft-teams"
+      "nextdns-app"
       "obsidian"
       "teamviewer"
     ];
