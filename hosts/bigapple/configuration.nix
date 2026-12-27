@@ -108,10 +108,6 @@ in {
       "mas"
       "node"
       "pipx"
-      {
-        name = "syncthing";
-        restart_service = "changed";
-      }
     ];
     casks = [
       "balenaetcher"
